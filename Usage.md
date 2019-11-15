@@ -1,0 +1,4 @@
+- When in game, press `Shift+Alt+M` for the options menu.
+- Set a keybind to use the overlay. This is the only keybind you will use in practice.
+- Set each game keybind for the mounts (you must set these first in your game options, under controls, after you've unlocked the mounts). These are used by the plugin to trigger mounting. They should be matching up like so: ![Setting your keybinds](https://user-images.githubusercontent.com/6128966/68906438-893f0280-0744-11ea-9d2b-648d18eed2df.png)
+- Hold the main key to show the overlay, move the mouse in the desired direction, then release the key to trigger mounting/dismounting.
