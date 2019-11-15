@@ -69,10 +69,10 @@ A: Absolutely! This whole repository is MIT licensed, so everything here is up f
 
 ### Q10: I'm getting a bug/crash/issue that's not mentioned here, what do I do?
 
-A: Please make an issue in the Github page and label it as `bug` or `question` as relevant to let me know, I'll do my best to help!
+A: Please make an [issue](https://github.com/Friendly0Fire/GW2Radial/issues/) in the Github page and label it as [bug](https://github.com/Friendly0Fire/GW2Radial/issues/new?template=bug_report.md) or [question](https://github.com/Friendly0Fire/GW2Radial/issues/new?template=feature-suggestion.md) as relevant to let me know, I'll do my best to help!
 
 ---
 
 ### Q11: I have an idea for a new feature/new addon!
 
-A: Feel free to make an issue in the Github page and label it as `suggestion`!
+A: Feel free to make an [issue](https://github.com/Friendly0Fire/GW2Radial/issues/) in the Github page and label it as [suggestion](https://github.com/Friendly0Fire/GW2Radial/issues/new?template=feature-suggestion.md)!
