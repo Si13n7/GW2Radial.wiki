@@ -1,0 +1,1 @@
+_(Please note that 99% of all texts were written by [@Friendly0Fire](https://github.com/Friendly0Fire))_
